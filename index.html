@@ -6,7 +6,7 @@
     <title>Dastavka Baza</title>
     <script>
         const s = document.createElement('script');
-        s.src = 'https://' + 'telegram.org/js/telegram-web-app.js';
+        s.src = ['https:', '', 'telegram.org', 'js', 'telegram-web-app.js'].join('/');
         document.head.appendChild(s);
     </script>
     <style>
@@ -59,7 +59,7 @@
         }
         .card h3 { margin: 0 0 8px 0; font-size: 18px; }
         .card p { margin: 4px 0; font-size: 14px; }
-        #status { text-align: center; font-size: 13px; opacity: 0.7; margin-bottom: 10px; }
+        #status { text-align: center; font-size: 13px; opacity: 0.8; margin-bottom: 10px; }
     </style>
 </head>
 <body>
@@ -84,8 +84,3 @@
         <input type="text" id="orgLocation" placeholder="Lokatsiya (Yandex/Google link yoki 41.2995, 69.2401)">
         <button class="btn" id="saveBtn" onclick="saveClient()">Umumiy bazaga saqlash</button>
     </div>
-
-    <script type="module">
-        const fbBase = "https://" + "https://gstatic.com";
-        const { initializeApp } = await import(fbBase + "firebase-app.js");
-        const { getFirestore, collection, addDoc, onSnapshot } = await import(fbBase + "firebase-firestore.js");
